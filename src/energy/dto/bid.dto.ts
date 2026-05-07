@@ -45,19 +45,8 @@ export class BidDeliveryTermsDto {
   @IsOptional()
   @IsObject()
   deliveryLocation?: {
-    @IsNumber()
-    @Min(-90)
-    @Max(90)
     latitude: number;
-
-    @IsNumber()
-    @Min(-180)
-    @Max(180)
     longitude: number;
-
-    @IsOptional()
-    @IsString()
-    @Length(1, 200)
     address?: string;
   };
 
@@ -195,19 +184,8 @@ export class BidMetadataDto {
   @IsOptional()
   @IsObject()
   riskAssessment?: {
-    @IsNumber()
-    @Min(0)
-    @Max(100)
     financial: number;
-
-    @IsNumber()
-    @Min(0)
-    @Max(100)
     operational: number;
-
-    @IsNumber()
-    @Min(0)
-    @Max(100)
     regulatory: number;
   };
 

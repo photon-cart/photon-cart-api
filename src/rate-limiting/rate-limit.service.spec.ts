@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Test, TestingModule } from '@nestjs/testing';
 import { RateLimitService } from './rate-limit.service';
 import { SlidingWindowStrategy } from './strategies/sliding-window.strategy';

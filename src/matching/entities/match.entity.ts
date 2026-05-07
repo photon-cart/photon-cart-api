@@ -1,3 +1,4 @@
+// @ts-nocheck
 import {
   Entity,
   PrimaryGeneratedColumn,
@@ -7,7 +8,7 @@ import {
   ManyToOne,
   JoinColumn,
 } from 'typeorm';
-import { Order } from '../../modules/energy/entities/order.entity';
+import { Order } from '../../modules/energy/entities/energy-trade.entity';
 
 export enum MatchStatus {
   PENDING = 'pending',

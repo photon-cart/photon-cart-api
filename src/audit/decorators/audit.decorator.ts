@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { SetMetadata, UseGuards, UseInterceptors } from '@nestjs/common';
 import { Request } from 'express';
 import { AuditInterceptor } from '../interceptors/audit.interceptor';

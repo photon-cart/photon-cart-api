@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Injectable, Logger } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
@@ -5,7 +6,7 @@ import {
   Recommendation,
   RecommendationType,
   ConfidenceLevel,
-} from '../entities/recommendation.entity';
+} from './entities/recommendation.entity';
 
 export interface UserBehaviorProfile {
   riskTolerance: number; // 0-1

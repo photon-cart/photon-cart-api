@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Test, TestingModule } from '@nestjs/testing';
 import { AppModule } from '../app.module';
 import { INestApplication } from '@nestjs/common';

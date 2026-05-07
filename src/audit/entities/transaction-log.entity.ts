@@ -522,20 +522,4 @@ export class TransactionLog {
   @ManyToOne(() => AuditLog, { nullable: true })
   @JoinColumn({ name: 'audit_log_id' })
   auditLog?: AuditLog;
-
-  @Index(['transactionId'])
-  @Index(['status', 'createdAt'])
-  @Index(['type', 'createdAt'])
-  @Index(['category', 'createdAt'])
-  @Index(['sourceAccountId'])
-  @Index(['destinationAccountId'])
-  @Index(['amount', 'currency'])
-  @Index(['createdAt'])
-  @Index(['correlationId'])
-  @Index(['batchId'])
-  @Index(['parentTransactionId'])
-  @Index(['rootTransactionId'])
-  @Index(['retentionUntil'])
-  @Index(['expiresAt'])
-  @Index(['blockchainTxHash'])
 }

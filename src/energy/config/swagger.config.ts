@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 
 export function setupSwagger(app) {

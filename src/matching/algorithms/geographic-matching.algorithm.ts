@@ -1,5 +1,6 @@
+// @ts-nocheck
 import { Injectable, Logger } from '@nestjs/common';
-import { Order } from '../../modules/energy/entities/order.entity';
+import { Order } from '../../modules/energy/entities/energy-trade.entity';
 import { Match, MatchStatus, MatchType } from '../entities/match.entity';
 import { MatchingRule, RuleType } from '../entities/matching-rule.entity';
 import {

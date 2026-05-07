@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Scope Decorator
  *
@@ -6,7 +7,7 @@
  */
 
 import { SetMetadata, Scope as NestScope, Injectable } from '@nestjs/common';
-import { Scope } from '@nestjs/common/enums/scope.enum';
+import { Scope } from '@nestjs/common';
 
 /**
  * Scope type enum

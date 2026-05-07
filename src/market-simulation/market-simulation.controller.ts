@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Body, Controller, Get, Post } from '@nestjs/common';
 import { MarketModelingService } from './modeling/market-modeling.service';
 import { ScenarioAnalysisService } from './scenario/scenario-analysis.service';

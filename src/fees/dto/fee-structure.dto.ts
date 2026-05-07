@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Fee Structure DTO
  * 

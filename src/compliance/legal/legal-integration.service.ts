@@ -438,7 +438,7 @@ export class LegalIntegrationService implements OnModuleInit {
         totalJurisdictions: jurisdictions.length,
         totalCategories: categories.length,
         totalRegulations: this.regulations.size,
-      };
+      },
     };
   }
 

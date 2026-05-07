@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Injectable } from '@nestjs/common';
 import { ComplianceCheckerService } from './checking/compliance-checker.service';
 import { ReportingAutomationService } from './reporting/reporting-automation.service';

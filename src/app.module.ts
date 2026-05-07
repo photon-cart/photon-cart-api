@@ -26,7 +26,7 @@ import { TransactionModule } from './transactions/transaction.module';
 import { SecurityHeadersService } from './security/headers/security-headers.service';
 import { ResponseInterceptor } from './common/interceptors/response.interceptor';
 import { HttpExceptionFilter } from './common/filters/http-exception.filter';
-import { HealthController } from './health.controller';
+import { HealthModule } from './health/health.module';
 
 // Import entities for the matching system
 import { Order } from './matching/entities/order.entity';
@@ -61,6 +61,7 @@ import { OrderBook } from './matching/entities/order-book.entity';
     ScheduleModule.forRoot(),
     
     TerminusModule,
+    HealthModule,
     
     // Import the new high-frequency matching module
     HighFrequencyMatchingModule,
@@ -85,7 +86,7 @@ import { OrderBook } from './matching/entities/order-book.entity';
     
     // Other existing modules can be imported here as needed
   ],
-  controllers: [HealthController],
+  controllers: [],
   providers: [
     SecurityHeadersService,
     ResponseInterceptor,

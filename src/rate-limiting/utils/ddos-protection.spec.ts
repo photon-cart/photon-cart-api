@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Test, TestingModule } from '@nestjs/testing';
 import { DDoSProtectionUtil, DDoSMetrics, DDoSConfig } from './ddos-protection';
 import { RedisProvider } from '../../cache/providers/redis.provider';

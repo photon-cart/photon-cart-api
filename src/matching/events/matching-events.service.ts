@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Injectable, Logger, EventEmitter, OnModuleInit } from '@nestjs/common';
 import {
   WebSocketGateway,

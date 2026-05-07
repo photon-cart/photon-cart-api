@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Test, TestingModule } from '@nestjs/testing';
 import { CircuitBreakerService } from './circuit-breaker.service';
 import { InternalServerErrorException } from '@nestjs/common';

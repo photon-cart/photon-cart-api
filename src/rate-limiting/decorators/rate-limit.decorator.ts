@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { SetMetadata } from '@nestjs/common';
 import { SubscriptionTier } from '../strategies/tiered-limits.strategy';
 

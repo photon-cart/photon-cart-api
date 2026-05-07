@@ -5,10 +5,10 @@
  */
 
 import { Injectable, Logger, NotFoundException } from '@nestjs/common';
-import { FeeStructure, FeeType, FeeCategory } from '../entities/fee-structure.entity';
-import { FeeTransaction, FeeStatus, FeeCollectionMethod, FeeBreakdown } from '../entities/fee-transaction.entity';
-import { CalculateFeeDto } from '../dto/calculate-fee.dto';
-import { FeeCalculatorService } from '../calculators/fee-calculator.service';
+import { FeeStructure, FeeType, FeeCategory } from './entities/fee-structure.entity';
+import { FeeTransaction, FeeStatus, FeeCollectionMethod, FeeBreakdown } from './entities/fee-transaction.entity';
+import { CalculateFeeDto } from './dto/calculate-fee.dto';
+import { FeeCalculatorService } from './calculators/fee-calculator.service';
 
 @Injectable()
 export class FeesService {

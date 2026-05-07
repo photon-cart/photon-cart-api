@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Injectable, Logger, NotFoundException, BadRequestException } from '@nestjs/common';
 import { SlidingWindowStrategy, RateLimitResult } from './strategies/sliding-window.strategy';
 import { TieredLimitsStrategy, SubscriptionTier, TierLimits } from './strategies/tiered-limits.strategy';

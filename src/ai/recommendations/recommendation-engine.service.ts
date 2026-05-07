@@ -6,7 +6,7 @@ import {
   Recommendation,
   RecommendationType,
   ConfidenceLevel,
-} from '../entities/recommendation.entity';
+} from './entities/recommendation.entity';
 
 @Injectable()
 export class RecommendationEngineService {

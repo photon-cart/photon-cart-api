@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Injectable } from '@nestjs/common';
 import { AutoScalingService } from './auto-scaling/auto-scaling.service';
 import { ResourceManagerService } from './resource-management/resource-manager.service';

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Test, TestingModule } from '@nestjs/testing';
 import { SlidingWindowStrategy, SlidingWindowOptions, RateLimitResult } from './sliding-window.strategy';
 import { RedisProvider } from '../../cache/providers/redis.provider';

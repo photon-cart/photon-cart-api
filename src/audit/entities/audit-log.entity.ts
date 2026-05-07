@@ -318,14 +318,4 @@ export class AuditLog {
 
   @UpdateDateColumn({ name: 'updated_at' })
   updatedAt: Date;
-
-  @Index(['userId', 'createdAt'])
-  @Index(['resource', 'resourceId'])
-  @Index(['action', 'createdAt'])
-  @Index(['severity', 'createdAt'])
-  @Index(['status', 'createdAt'])
-  @Index(['createdAt'])
-  @Index(['correlationId'])
-  @Index(['batchId'])
-  @Index(['retentionUntil'])
 }
