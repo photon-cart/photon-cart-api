@@ -1,3 +1,45 @@
-node_modules
-dist
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Test coverage
+coverage/
+
+# TypeScript
 *.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Duplicate/copy files
+* - Copy*
+*- Copy.*
+
+# One-off scripts
+create-pr.sh
+fix-pipeline.sh
+
+# Redundant PR description files
+create-pr.md
+pr-description.md
+short-pr-description.md
+risk-management-pr-description.md
+SETTLEMENT-SECURITY-PR-DESCRIPTION.md
+DETAILED_DESCRIPTION.md
+PR-CREATED.md
+PR_DESCRIPTION.md
+PR_TEMPLATE.md
+README-PROGRESS.md
